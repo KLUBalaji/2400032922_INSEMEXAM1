@@ -1,0 +1,37 @@
+// Importing React and ReactDOM
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+
+// Step 1: Create a functional component named Welcome
+// This component accepts a "name" prop and displays a personalized message
+function Welcome(props) {
+  return (
+    <div style={{ 
+      backgroundColor: "#f0f8ff", 
+      padding: "10px", 
+      margin: "10px", 
+      borderRadius: "8px", 
+      textAlign: "center" 
+    }}>
+      <h2>Welcome, {props.name}!</h2>
+    </div>
+  );
+}
+
+// Step 2: Create the main App component
+// Render the Welcome component dynamically with different names
+function App() {
+  return (
+    <div>
+      <h1>Student Dashboard</h1>
+      <Welcome name="Deepak" />
+      <Welcome name="Priya" />
+      <Welcome name="Rahul" />
+      <Welcome name="Asha" />
+    </div>
+  );
+}
+
+// Step 3: Render the App component into the root element
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<App />);
